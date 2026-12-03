@@ -28,6 +28,7 @@ window.PROFILE = {
     {en:'Blockchain Design (Planned Next Step)',zh:'区块链设计（下一步计划）',detail:'As a next step, I plan to explore blockchain design.',detailZh:'下一步计划探索区块链设计。'}
   ],
   publications:[
+    {id:'entitystory-aaai-2027',authorRole:'first',year:2027,title:'EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency',authors:'Cheng Cheng.',venue:'AAAI 2027. Accepted.',venueZh:'AAAI 2027，已接收。',links:{}},
     {id:'emse-2026',authorRole:'other',year:2026,title:'An Exploratory Study on Fine-Tuning Large Language Models for Secure Code Generation.',authors:'Junjie Li, Farah Rabbi, Cheng Cheng, Aseem Sangalay, Yuan Tian, Jinqiu Yang.',venue:'Empirical Software Engineering, 31(4), Article 81, 2026.',links:{}},
     {id:'forge-2024',authorRole:'other',year:2024,title:'Fine Tuning Large Language Model for Secure Code Generation.',authors:'Junjie Li, Aseem Sangalay, Cheng Cheng, Yuan Tian, Jinqiu Yang.',venue:'2024 IEEE/ACM First International Conference on AI Foundation Models and Software Engineering (FORGE 2024).',links:{}},
     {id:'llm4code-2024',authorRole:'first',year:2024,title:'Benchmarking the Security Aspect of Large Language Model-Based Code Generation.',authors:'Cheng Cheng, Jinqiu Yang.',venue:'LLM4Code 2024: Workshop on Large Language Models for Code (co-located with ICSE 2024), 2024.',links:{}},
