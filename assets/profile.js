@@ -37,7 +37,7 @@ window.PROFILE = {
   ],
   manuscripts:[
     {id:'detect-repair-verify',authorRole:'first',year:2026,title:'Detect-Confirm-Repair-Verify for LLM-Generated Software Projects: A Multi-Domain, Multi-Language Empirical Study.',authors:'Cheng Cheng.',venue:'Revised manuscript submitted to Empirical Software Engineering.',venueZh:'修订稿已投稿至 Empirical Software Engineering。',summary:'The arXiv link provides the first submission in 2026 under an earlier title. The year above refers to this preprint.',summaryZh:'arXiv 链接为 2026 年使用较早题名的初次投稿版本；上方年份指预印本年份。',links:{'First submission (arXiv)':'https://arxiv.org/abs/2603.23633'}},
-    {id:'vulnerability-survey',authorRole:'first',year:2026,title:'A Survey on Software Vulnerability Management.',authors:'Cheng Cheng, Jinqiu Yang.',venue:'2026. Rejected; currently being rewritten.',venueZh:'2026 年。已拒稿；正在重写。',links:{}}
+    {id:'vulnerability-survey',authorRole:'first',year:2026,title:'A Survey on Software Vulnerability Management.',authors:'Cheng Cheng, Jinqiu Yang.',venue:'2026. Rejected.',venueZh:'2026 年。已拒稿。',links:{}}
   ],
   education:[
     {period:'2019–Present',title:'PhD in Software Engineering',titleZh:'软件工程博士在读',institution:'Concordia University, Montreal, Canada',institutionZh:'康考迪亚大学，加拿大蒙特利尔'},
