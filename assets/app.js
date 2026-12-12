@@ -17,9 +17,9 @@
   const independentResearch = () => `<section id="independent-research" class="notice research-independence" aria-label="独立研究 / Independent research"><strong>${bi('Independent Research Without Bursary Funding','无 bursary 资助的独立研究')}</strong><p>${field(p,'independentResearch','body-pair')}</p></section>`;
   const heading = (level,en,zh,id='',cls='') => `<h${level}${id?` id="${id}"`:''} class="${cls}">${bi(en,zh)}</h${level}>`;
   const authorNames = names => p.name ? esc(names).split(esc(p.name)).join(`<strong>${esc(p.name)}</strong>`) : esc(names);
-  // Number accepted/published work once so filtering and both views keep the same labels.
+  // Number accepted/published first-author work consistently across both views.
   const publicationNumbers=new Map(
-    [...p.publications].filter(item=>!item.placeholder).sort((a,b)=>b.year-a.year)
+    [...p.publications].filter(item=>item.authorRole==='first'&&!item.placeholder).sort((a,b)=>b.year-a.year)
       .map((item,index)=>[item.id,index+1])
   );
   function paperCard(item) {
