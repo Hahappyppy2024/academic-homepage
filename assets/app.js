@@ -17,12 +17,17 @@
   const independentResearch = () => `<section id="independent-research" class="notice research-independence" aria-label="独立研究 / Independent research"><strong>${bi('Independent Research Without Bursary Funding','无 bursary 资助的独立研究')}</strong><p>${field(p,'independentResearch','body-pair')}</p></section>`;
   const heading = (level,en,zh,id='',cls='') => `<h${level}${id?` id="${id}"`:''} class="${cls}">${bi(en,zh)}</h${level}>`;
   const authorNames = names => p.name ? esc(names).split(esc(p.name)).join(`<strong>${esc(p.name)}</strong>`) : esc(names);
+  // Number accepted/published work once so filtering and both views keep the same labels.
+  const publicationNumbers=new Map(
+    [...p.publications].filter(item=>!item.placeholder).sort((a,b)=>b.year-a.year)
+      .map((item,index)=>[item.id,index+1])
+  );
   function paperCard(item) {
     const labels={Paper:'论文',Code:'代码',Data:'数据',Project:'项目',PDF:'全文',Slides:'幻灯片','First submission (arXiv)':'初稿（arXiv）'};
     const resources=Object.entries(item.links||{}).map(([label,href])=>link(href,label,labels[label]||'')).join('');
     const soleAuthor=item.authors.trim().replace(/\.$/,'')===p.name;
     const metadata=(soleAuthor?bi('Sole author','独立作者'):'')+(item.placeholder?'<span class="placeholder">'+bi('Placeholder','待替换示例')+'</span>':'');
-    return `<article class="paper" id="${esc(item.id)}">${metadata?`<div class="paper-meta">${metadata}</div>`:''}<h3>${field(item,'title')}</h3><div class="authors">${authorNames(item.authors)}</div><div class="venue">${field(item,'venue')}</div>${item.summary?`<p class="summary">${field(item,'summary','body-pair')}</p>`:''}${resources?`<div class="resources">${resources}</div>`:''}</article>`;
+    return `<article class="paper" id="${esc(item.id)}">${metadata?`<div class="paper-meta">${metadata}</div>`:''}<h3${publicationNumbers.has(item.id)?' style="display:flex;align-items:baseline;gap:.4em"':''}>${publicationNumbers.has(item.id)?`<span class="publication-number" style="flex:none;font-size:.72em">[${publicationNumbers.get(item.id)}]</span>`:''}${field(item,'title')}</h3><div class="authors">${authorNames(item.authors)}</div><div class="venue">${field(item,'venue')}</div>${item.summary?`<p class="summary">${field(item,'summary','body-pair')}</p>`:''}${resources?`<div class="resources">${resources}</div>`:''}</article>`;
   }
   const papers = [...p.publications, ...p.manuscripts];
   function years(role){return [...new Set(papers.filter(x=>x.authorRole===role&&Number.isInteger(x.year)).map(x=>x.year))].sort((a,b)=>b-a);}
