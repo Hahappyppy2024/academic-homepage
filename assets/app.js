@@ -18,7 +18,7 @@
   const authorNames = names => p.name ? esc(names).split(esc(p.name)).join(`<strong>${esc(p.name)}</strong>`) : esc(names);
   // Number accepted/published first-author work consistently across both views.
   const publicationNumbers=new Map(
-    [...p.publications].filter(item=>item.authorRole==='first'&&!item.placeholder).sort((a,b)=>b.year-a.year)
+    [...p.publications].filter(item=>item.authorRole==='first'&&!item.placeholder).sort((a,b)=>a.year-b.year)
       .map((item,index)=>[item.id,index+1])
   );
   function paperCard(item) {
