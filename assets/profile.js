@@ -2,12 +2,12 @@
 // English source facts and faithful Chinese translations; no inferred appointments or publication claims.
 window.PROFILE = {
   name:'Cheng Cheng',nameZh:'程程',initials:'程程',
-  role:'PhD Candidate in Software Engineering',roleZh:'软件工程博士候选人',
+  role:'PhD in Software Engineering',roleZh:'软件工程博士',
   institution:'Concordia University · Montreal, Canada',institutionZh:'康考迪亚大学 · 加拿大蒙特利尔',
   tagline:'Explore with curiosity, address real-world problems through rigorous research, and serve the people wholeheartedly.',
   taglineZh:'以好奇心探索，\n以扎实研究回应真实问题，\n全心全意为人民服务。',
-  bio:'I am a PhD candidate in Software Engineering at Concordia University. My research focuses on software security, vulnerability management, and the security evaluation of LLM-generated code. I study how generated software can be benchmarked, detected, repaired, and verified through executable functional and security tests.',
-  bioZh:'我是康考迪亚大学软件工程博士候选人。我的研究聚焦软件安全、漏洞管理与大语言模型生成代码的安全评估，探索如何通过可执行的功能与安全测试，对生成软件开展基准评测、漏洞检测、修复与验证。',
+  bio:'I hold a PhD in Software Engineering from Concordia University. My research focuses on software security, vulnerability management, and the security evaluation of LLM-generated code. I study how generated software can be benchmarked, detected, repaired, and verified through executable functional and security tests.',
+  bioZh:'我已获得康考迪亚大学软件工程博士学位。我的研究聚焦软件安全、漏洞管理与大语言模型生成代码的安全评估，探索如何通过可执行的功能与安全测试，对生成软件开展基准评测、漏洞检测、修复与验证。',
   email:'chengcheng.study@gmail.com',universityEmail:'cheng.cheng.20171@mail.concordia.ca',
   location:'Montreal, QC, Canada',locationZh:'加拿大魁北克省蒙特利尔',
   scholar:'https://scholar.google.ca/citations?user=1F_HI-AAAAAJ&hl=en',orcid:'https://orcid.org/0000-0001-6962-6923',github:'https://github.com/Hahappyppy2024',cv:'assets/Cheng_Cheng_Academic_CV_20261203_courses.pdf',portrait:'',
@@ -40,11 +40,11 @@ window.PROFILE = {
     {id:'vulnerability-survey',authorRole:'first',year:2026,title:'A Survey on Software Vulnerability Management.',authors:'Cheng Cheng, Jinqiu Yang.',venue:'2026. Rejected.',venueZh:'2026 年。已拒稿。',links:{}}
   ],
   education:[
-    {period:'2019–Present',title:'PhD in Software Engineering',titleZh:'软件工程博士在读',institution:'Concordia University, Montreal, Canada',institutionZh:'康考迪亚大学，加拿大蒙特利尔'},
+    {period:'2019–2026',title:'PhD in Software Engineering',titleZh:'软件工程博士',institution:'Concordia University, Montreal, Canada',institutionZh:'康考迪亚大学，加拿大蒙特利尔'},
     {period:'2017–2019',title:'Master of Software Engineering',titleZh:'软件工程硕士',institution:'Concordia University, Montreal, Canada',institutionZh:'康考迪亚大学，加拿大蒙特利尔'},
     {period:'2010–2015',title:'Bachelor of Software Engineering',titleZh:'软件工程学士',institution:'Concordia University, Montreal, Canada',institutionZh:'康考迪亚大学，加拿大蒙特利尔'}
   ],
-  experience:[{period:'2019–Present',title:'PhD Researcher',titleZh:'博士研究人员',institution:'Concordia University',institutionZh:'康考迪亚大学',description:'Designed security-oriented benchmarks and functional and exploit test suites. Studied detection, repair and verification of LLM-generated code across languages and prompt granularities; conducted vulnerability management reviews and secure code generation studies.',descriptionZh:'设计安全评测基准、功能测试与漏洞利用测试；开展跨语言、跨提示粒度的大模型生成代码检测、修复与验证研究，以及漏洞管理综述和安全代码生成实证研究。'}],
+  experience:[{period:'2019–2026',title:'PhD Researcher',titleZh:'博士研究人员',institution:'Concordia University',institutionZh:'康考迪亚大学',description:'Designed security-oriented benchmarks and functional and exploit test suites. Studied detection, repair and verification of LLM-generated code across languages and prompt granularities; conducted vulnerability management reviews and secure code generation studies.',descriptionZh:'设计安全评测基准、功能测试与漏洞利用测试；开展跨语言、跨提示粒度的大模型生成代码检测、修复与验证研究，以及漏洞管理综述和安全代码生成实证研究。'}],
   teaching:[
   {
     "period": "COMP 248",
