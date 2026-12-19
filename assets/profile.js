@@ -13,8 +13,6 @@ window.PROFILE = {
   scholar:'https://scholar.google.ca/citations?user=1F_HI-AAAAAJ&hl=en',orcid:'https://orcid.org/0000-0001-6962-6923',github:'https://github.com/Hahappyppy2024',cv:'assets/Cheng_Cheng_Academic_CV_20261203_courses.pdf',portrait:'',
   sourceDate:'May 2026',sourceDateZh:'2026 年 5 月',
   homepage:'https://hahappyppy2024.github.io/academic-homepage/',
-  independentResearch:'Since 2023, I have pursued independent research without bursary funding, continuing to develop research questions, conduct studies, and write papers.',
-  independentResearchZh:'自 2023 年起，我在无 bursary 资助的情况下坚持开展独立研究，持续探索科研问题、开展研究并撰写论文。',
   researchIntro:'I develop security-oriented benchmarks and functional and exploit test suites for LLM-generated software, and study detection, repair and verification across programming languages and prompt granularities.',
   researchIntroZh:'我构建面向大语言模型生成软件的安全评测基准、功能测试与漏洞利用测试，并研究跨编程语言、跨提示粒度的漏洞检测、修复与验证流程。',
   teachingIntro:'My teaching assistant experience at Concordia University includes COMP 248, SOEN 331, SOEN 343, and SOEN 6461. Across these roles, my responsibilities have included tutorials, assignment and project grading, course tutoring, and student Q&A.',
