@@ -24,7 +24,7 @@
   function paperCard(item) {
     const labels={Paper:'论文',Code:'代码',Data:'数据',Project:'项目',PDF:'全文',Slides:'幻灯片','First submission (arXiv)':'初稿（arXiv）'};
     const resources=Object.entries(item.links||{}).map(([label,href])=>link(href,label,labels[label]||'')).join('');
-    const soleAuthor=item.authors.trim().replace(/\.$/,'')===p.name;
+    const soleAuthor=item.soleAuthor!==false&&item.authors.trim().replace(/\.$/,'')===p.name;
     const metadata=(soleAuthor?bi('Sole author','独立作者'):'')+(item.placeholder?'<span class="placeholder">'+bi('Placeholder','待替换示例')+'</span>':'');
     return `<article class="paper" id="${esc(item.id)}">${metadata?`<div class="paper-meta">${metadata}</div>`:''}<h3${publicationNumbers.has(item.id)?' style="display:flex;align-items:baseline;gap:.4em"':''}>${publicationNumbers.has(item.id)?`<span class="publication-number" style="flex:none;font-size:.72em">[${publicationNumbers.get(item.id)}]</span>`:''}${field(item,'title')}</h3><div class="authors">${authorNames(item.authors)}</div><div class="venue">${field(item,'venue')}</div>${item.summary?`<p class="summary">${field(item,'summary','body-pair')}</p>`:''}${resources?`<div class="resources">${resources}</div>`:''}</article>`;
   }
